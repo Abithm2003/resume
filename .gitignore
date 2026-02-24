@@ -1,0 +1,6 @@
+node_modules/
+.env
+dist/
+build/
+tunnel.log
+tunnel2.log
